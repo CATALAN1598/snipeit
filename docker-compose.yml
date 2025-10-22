@@ -1,0 +1,16 @@
+# Compose file for production.
+
+volumes:
+  storage:
+
+services:
+  app:
+    image: snipe/snipe-it:${APP_VERSION:-latest}
+    restart: unless-stopped
+    volumes:
+      - storage:/var/lib/snipeit
+    ports:
+      - "${APP_PORT:-8000}:80"
+    env_file:
+      - .env
+
