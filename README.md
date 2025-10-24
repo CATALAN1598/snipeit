@@ -1,7 +1,7 @@
 # SNIPE-IT
 ## Docker avec base de données externe
 
-Snipe-it est un logiciel OpenSource [Snipe-IT]('https://snipeitapp.com/') pour la gestion des actifs.
+Snipe-it est un logiciel OpenSource [Snipe-IT](https://snipeitapp.com/) pour la gestion des actifs.
 
 Cette application permet d'avoir un logiel de gestion d'actif léger.
 
@@ -16,7 +16,7 @@ Ce dépot contient:
 
 ## Documentation Offcielle 
 
-- [Documentation]('https://snipe-it.readme.io/docs/introduction')
+- [Documentation](https://snipe-it.readme.io/docs/introduction)
 
 ## Installation
 
@@ -60,7 +60,7 @@ Ce dépot contient:
 
 Editer le fichier .env avec les bonnes valeurs. Référez-vous à la documentation officiel en cas de doute.
 
-[ENV Configuration]('https://snipe-it.readme.io/docs/configuration')
+[ENV Configuration](https://snipe-it.readme.io/docs/configuration)
 
 - Docker compose avec le fichier modifié **docker-compose.yml**
 
