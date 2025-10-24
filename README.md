@@ -1,4 +1,5 @@
-# Snipe-it modifié
+# SNIPE-IT
+## Docker avec base de données externe
 
 Snipe-it est un logiciel OpenSource [Snipe-IT]('https://snipeitapp.com/') pour la gestion des actifs.
 
@@ -39,7 +40,7 @@ Ce dépot contient:
 
 - Grant les privilèges
 
-'mysql# GRANT ALL PRIVILEGES ON snipeit.* TO 'snipeit'@'%';`
+`mysql# GRANT ALL PRIVILEGES ON snipeit.* TO 'snipeit'@'%';`
 
 - Application des droits
 
