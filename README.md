@@ -58,9 +58,7 @@ Ce dépot contient:
 
 - Adaptation du fichier d'environnement
 
-Editer le fichier .env avec les bonnes valeurs. Référez-vous à la documentation officiel en cas de doute.
-
-[ENV Configuration](https://snipe-it.readme.io/docs/configuration)
+Editer le fichier .env avec les bonnes valeurs. Référez-vous à la [Documentation officielle](https://snipe-it.readme.io/docs/configuration) en cas de doute.
 
 - Docker compose avec le fichier modifié **docker-compose.yml**
 
