@@ -7,7 +7,7 @@ Cette application permet d'avoir un logiel de gestion d'actif léger.
 
 L'éditeur nous mets à disposition un docker afin de déployer la solution.
 
-Ce dépot permet d'installer snipe-it en docker avec une base de données MySQL (MariaDB) extene.
+Ce dépot permet d'installer snipe-it en docker avec une base de données MySQL (MariaDB) externe.
 
 Ce dépot contient:
 
@@ -54,7 +54,7 @@ Ce dépot contient:
 
 - Génération de votre clé d'application
 
-`bash#i docker compose run --rm app php artisan key:generate --show `
+`bash# docker compose run --rm app php artisan key:generate --show `
 
 - Adaptation du fichier d'environnement
 
